@@ -25,6 +25,8 @@ As before, the 3 is the weight, and we are trying to grab the c:raw_osmium tag. 
 
 <details><summary>Example 4 entry: "#milkevsoreminers:basic_mining_rig"</summary>
 Unlike the prior examples, this one has no weight. This references another recipe's output. This can be used between any of the recipe types. It will simply add all of the output list of that table into this ones table with the same weights.
+
+When adding milkevsoreminers:sifter or milkevsoreminers:advanced_sifter to the output, add ";<item.>" as well to specify which input to copy. Ex: #milkevsoreminers:sifter;minecraft:sand
 </details>
 
 ## Chance & Rolls
